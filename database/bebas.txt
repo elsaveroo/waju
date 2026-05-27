@@ -1,0 +1,23 @@
+                                        <!--
+
+
+                                            <img alt="<?= $keranjang['nama_baju'] ?>" height="150" src="<?= $keranjang['foto_baju'] ?>" width="100"/>
+                                            <div class="product-info">
+                                                <h5 class="fw-bold"><?= $keranjang['nama_baju'] ?></h5>
+                                                <p>Rp. <?= $keranjang['harga_baju'] ?></p>
+                                                <p><?= $keranjang['ukuran_baju'] ?></p>
+                                                <div class="product-actions">
+                                                    <button class="btn btn-trash">
+                                                        <i class="fas fa-trash-alt"></i>
+                                                    </button>
+                                                    <div class="quantity">
+                                                        <button class="btn btn-sm btn-decrease">-</button>
+                                                        <input class="form-control quantity-input" type="text" value="1"/>
+                                                        <button class="btn btn-sm btn-increase">+</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="divider"></div>
+
+                                        -->

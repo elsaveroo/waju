@@ -1,0 +1,29 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+Copyright Copyright 2024 Google LLC.  All Rights Reserved.
+FontName Material Symbols Outlined
+FontSubfamily Regular
+UniqueID 2.801;GOOG;MaterialSymbolsOutlined-Regular
+FullName Material Symbols Outlined Regular
+Version Version 2.801
+PostScriptName MaterialSymbolsOutlined-Regular
+Weight Medium
+ItalicAngle 0
+IsFixedPitch true
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 1100
+Descender -100
+FontBBox -13 -95 1013 1001
+StartCharMetrics 7
+U 32 ; WX 1000 ; N uni0020 ; G 2
+U 99 ; WX 1000 ; N uni0063 ; G 3
+U 101 ; WX 1000 ; N uni0065 ; G 4
+U 104 ; WX 1000 ; N uni0068 ; G 5
+U 107 ; WX 1000 ; N uni006b ; G 6
+U 58826 ; WX 1000 ; N unie5ca ; G 1
+EndCharMetrics
+EndFontMetrics

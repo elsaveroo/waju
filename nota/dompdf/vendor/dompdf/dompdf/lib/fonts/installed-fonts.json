@@ -1,0 +1,31 @@
+{
+    "material icons": {
+        "normal": "material_icons_normal_d4f0c36531731df40973b0163af73ef2"
+    },
+    "roboto": {
+        "300": "D:\\laragon\\www\\WAJU\\nota\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/roboto_300_cc4e76f50b66ce9ac2b3d8a19b5f276d",
+        "normal": "D:\\laragon\\www\\WAJU\\nota\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/roboto_normal_e794639d941c5ae548beb5b53f96d8e5",
+        "500": "D:\\laragon\\www\\WAJU\\nota\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/roboto_500_64eaa50e2bf35fe15f6cb55ada83a64e",
+        "bold": "roboto_bold_9420b318fa9b620e67bbd96e8ff529e0"
+    },
+    "material symbols outlined": {
+        "normal": "material_symbols_outlined_normal_5ac56e13237564e4c496990ff166edf2"
+    },
+    "font awesome 5 brands": {
+        "normal": "font_awesome_5_brands_normal_fe9f8889de14dac4e5423b59c7c9c4d7"
+    },
+    "font awesome 5 free": {
+        "normal": "font_awesome_5_free_normal_63ceaa3a26a25d15acc67a2a92a86505",
+        "900": "D:\\laragon\\www\\WAJU\\nota\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/font_awesome_5_free_900_e28be8b0559d1fb8cc4e17872df29e2a"
+    },
+    "font awesome 6 brands": {
+        "normal": "font_awesome_6_brands_normal_fe9f8889de14dac4e5423b59c7c9c4d7"
+    },
+    "font awesome 6 free": {
+        "normal": "D:\\laragon\\www\\WAJU\\nota\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/font_awesome_6_free_normal_63ceaa3a26a25d15acc67a2a92a86505",
+        "900": "font_awesome_6_free_900_e28be8b0559d1fb8cc4e17872df29e2a"
+    },
+    "fontawesome": {
+        "normal": "fontawesome_normal_06860fa9961d464ff5b77a2ec3345004"
+    }
+}
